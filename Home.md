@@ -10,13 +10,29 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
  menus etc. This project also can get implement for places which has high queue on it like hospitals, banks for make users relax by simply allow them to  
  track their current line in queue and notify them when their turn comes.  
 
-# Which Problems We Offer Solutions For?
+# Why I Am Going to Prefer Express As a User?
 
-* ✓ Elimating time taken by waiting to give an order,
-* ✓ Reducing resources on restaurant sides,
-* ✓ Eliminating health risks on public items such as restaurant menus, ticket machines, hospital lines etc.
-* ✓ Displaying current line in queue.
+  ## Let's Assume You Are Going to Restaurant
+  * It will reduce time from 10 minute to 30 seconds for giving an order.
+  * It will make you enable to customize your order easily.
+  * Let's assume you are in a foreign country, it will eliminate the language barrier between you and waiter.
+  * You are not going to wait on foot in line to give an order anymore. 
+  * You don't have to wait in sight of restaurant after you ordered because it will give you a notification when your order is prepared.
+  * We don't want you to touch restaurant menus before you eat something since menus are 185.000 times dirtier than public toilets according to 
+  researches. (According to a study, a restaurant menu can contain 185,000 germs per square centimeter. For reference, a public toilet has about 500- 
+  1,000 germs per square centimeter.) Resource: https://www.longdom.org/open-access/pathogen-persistence-in-restaurant-menus-comparison-between-materials-jfmsh-1000104.pdf
 
+  ## Let's Assume You Are Going to Bank (Will be implemented later)
+  * You don't have to wait on bank for your turn anymore because our application will send to you a notification when time comes for your turn.
+
+  ## Let's Assume You Are Going to Hospital (Will be implemented later)
+  * You don't have to wait in queue while you are sick. Use our application to get line in queue and wait for it whenever you want.
+
+# Why I Am Going to Prefer Express As a Business Owner?
+
+  * It will make your business faster since there are dramatical reducing on time to giving an order, taking a line in queue etc.
+  * It will reduce using money on spending things like menus, tickets etc.
+  
 
 
 
