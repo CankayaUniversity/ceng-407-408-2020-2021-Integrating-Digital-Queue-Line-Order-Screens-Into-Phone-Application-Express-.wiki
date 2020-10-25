@@ -2,7 +2,7 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
 
 # Description
   
-    This project is will available on both mobile application systems which is IOS and Android. It will be also available as Web Application for terminal   
+ This project is will available on both mobile application systems which is IOS and Android. It will be also available as Web Application for terminal   
  usage which targeted other side of users. The main purpose of project is to reduce the time needed for giving an order from queue to restaurants and  
  eliminating any possible health risks which can spread by interaction with people and restaurant menus which like COVID-19, Influenza, Sars etc.  
  Technology of QR will be allow us to reach that goal by simply scanning qr code on the designated areas such as restaurant tables or anywhere close to  
