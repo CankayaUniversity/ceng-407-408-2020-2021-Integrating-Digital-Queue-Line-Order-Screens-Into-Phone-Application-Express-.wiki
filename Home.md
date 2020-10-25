@@ -1,5 +1,8 @@
 Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Screens-Into-Phone-Application-Express- wiki!
 
+![PicsArt_10-25-10 58 23](https://user-images.githubusercontent.com/49036494/97118087-2e19dc00-1719-11eb-8140-d5f85514d1e0.jpg)
+
+
 # Description
   
  This project is will available on both mobile application systems which is IOS and Android. It will be also available as Web Application for terminal  
@@ -9,6 +12,9 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
  the restaurant which user wants to order from. It will also help to restaurants side as reducing time for taking orders and reducing resources by using  
  menus etc. This project also can get implement for places which has high queue on it like hospitals, banks for make users relax by simply allow them to  
  track their current line in queue and notify them when their turn comes.  
+
+![PicsArt_10-25-10 37 13](https://user-images.githubusercontent.com/49036494/97118102-3e31bb80-1719-11eb-86a4-6763529ee3a6.jpg)
+
 
 # Why I Am Going to Prefer Express As a User?
 
@@ -22,16 +28,23 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
   researches. (According to a study, a restaurant menu can contain 185,000 germs per square centimeter. For reference, a public toilet has about 500- 
   1,000 germs per square centimeter.) Resource: https://www.longdom.org/open-access/pathogen-persistence-in-restaurant-menus-comparison-between-materials-jfmsh-1000104.pdf
 
+![PicsArt_10-25-10 47 37](https://user-images.githubusercontent.com/49036494/97118122-4db10480-1719-11eb-9ba4-e866e83906b1.jpg)
+
+
   ## Let's Assume You Are Going to Bank (Will be implemented later)
   * You don't have to wait on bank for your turn anymore because our application will send to you a notification when time comes for your turn.
 
   ## Let's Assume You Are Going to Hospital (Will be implemented later)
   * You don't have to wait in queue while you are sick. Use our application to get line in queue and wait for it whenever you want.
 
+
 # Why I Am Going to Prefer Express As a Business Owner?
 
   * It will make your business faster since there are dramatical reducing on time to giving an order, taking a line in queue etc.
   * It will reduce using money on spending things like menus, tickets etc.
+
+![PicsArt_10-25-11 30 59 1273](https://user-images.githubusercontent.com/49036494/97118300-463e2b00-171a-11eb-8fee-80fbd19f9677.png)
+
   
 
 
