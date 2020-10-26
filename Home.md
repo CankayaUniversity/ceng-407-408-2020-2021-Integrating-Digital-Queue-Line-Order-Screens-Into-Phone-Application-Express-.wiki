@@ -45,8 +45,6 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
 
 ![PicsArt_10-25-11 30 59 1273](https://user-images.githubusercontent.com/49036494/97118300-463e2b00-171a-11eb-8fee-80fbd19f9677.png)
 
-![qr-code (2)](https://user-images.githubusercontent.com/47246431/97179300-b647c200-17a9-11eb-8bda-ed86c5e12852.png)
-
 
 
 
