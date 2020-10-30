@@ -4,7 +4,7 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
 
 # Project Members
 * Nadir Suhan ILTER https://github.com/COD3M4ST3R
-* Can OZAL https://github.com/canozal
+* Can ÖZAL https://github.com/canozal
 * Muhammed Talha ZAMBAK https://github.com/zambak06
 
 # Description
