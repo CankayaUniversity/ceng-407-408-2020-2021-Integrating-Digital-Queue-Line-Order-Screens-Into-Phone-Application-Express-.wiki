@@ -19,6 +19,6 @@
 ![baseline_info_black_24dp](https://user-images.githubusercontent.com/49036494/98027931-707ca080-1e1e-11eb-9029-aa16f5b040c8.png) **BENEFITS FOR BUSINESS OWNERS**
 
 
-![baseline_label_black_18dp](https://user-images.githubusercontent.com/49036494/98028763-98b8cf00-1e1f-11eb-9300-d2323ee4133e.png)**DEMO**
+![baseline_label_black_18dp](https://user-images.githubusercontent.com/49036494/98029168-298faa80-1e20-11eb-9f74-d7fc62c6d8c1.png)**DEMO**
 > ![baseline_android_black_18dp](https://user-images.githubusercontent.com/49036494/98028987-e9302c80-1e1f-11eb-9e42-b2ba103a8f9e.png)**DOWNLOAD FOR ANDROID**
 
