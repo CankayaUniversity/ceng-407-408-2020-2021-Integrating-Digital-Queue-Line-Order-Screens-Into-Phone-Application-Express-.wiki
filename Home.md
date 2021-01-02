@@ -11,6 +11,11 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
 > http://scoin.site
 
 # Description
+
+
+https://user-images.githubusercontent.com/49036494/103459846-d86a3d00-4d22-11eb-80e3-ffdb4d4c98d9.mp4
+
+
   
  This project is will available on both mobile application systems which is IOS and Android. It will be also available as Web Application for terminal  
  usage which targeted other side of users. The main purpose of project is to reduce the time needed for giving an order from queue to restaurants and  
