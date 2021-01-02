@@ -1,7 +1,8 @@
 https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Screens-Into-Phone-Application-Express-/blob/main/SRS.docx
 
 
-![](SRS.001.png)                                    
+![SRS 001](https://user-images.githubusercontent.com/49036494/103459638-e66b8e00-4d21-11eb-9f7f-e6d0718433e9.png)
+                                
 
 
 SOFTWARE REQUIREMENTS SPECIFICATION
@@ -101,7 +102,7 @@ track their current line in queue and notify them when their turn comes.
 
 easy to get and easy to use for potential 2 billion user around the world. 
 
-![](SRS.002.png)
+![SRS 002](https://user-images.githubusercontent.com/49036494/103459639-e7042480-4d21-11eb-9a32-6a15309a91f7.png)
 
 
 
@@ -127,7 +128,7 @@ easy to get and easy to use for potential 2 billion user around the world.
 
 
 
-![](SRS.003.png)
+![SRS 003](https://user-images.githubusercontent.com/49036494/103459640-e7042480-4d21-11eb-8bdb-b58b586e32c5.png)
 
 
 
@@ -152,7 +153,7 @@ There are many things to hold data on databases which can be designed as you wis
 
 
 
-![](SRS.004.png)
+![SRS 004](https://user-images.githubusercontent.com/49036494/103459641-e79cbb00-4d21-11eb-8843-c0aa1a1ced46.png)
 
 
 
@@ -176,7 +177,7 @@ There are many things to hold data on databases which can be designed as you wis
 they communicate between database and application itself to take data from database to load it for application or the other way around. They also connect for world wide web to establish connection for ethernet also.
 
 
-![](SRS.005.png)
+![SRS 005](https://user-images.githubusercontent.com/49036494/103459643-e79cbb00-4d21-11eb-9351-4b84bf8b1bb3.png)
 
 
 
@@ -199,7 +200,7 @@ Application (APP):	  Application for short term means app
 
 is a program that we load into our devices to run for specific things to complete. These are the last part of proccess which directly have communication with user. They have user interface and run specific algorithms to complete tasks.
 
-![](SRS.006.png)
+![SRS 006](https://user-images.githubusercontent.com/49036494/103459644-e8cde800-4d21-11eb-8321-95299dacfd33.png)
 
 
 1.4	Overview Of Document
@@ -219,9 +220,9 @@ is a program that we load into our devices to run for specific things to complet
 
 `	`We decided to use the Rapid Application Development (RAD) method in the project. The reason we chose this method is that we, as a software developer, also put ourselves in the customer position. After the work we do, we constantly ask about the work we do with our group friends and get feedback. Since we will examine the code we write at every stage of the code we write, we will greatly reduce the security risk in the code. We can change places that we don't like and thus we try to make the best product we can.
 
-![A picture containing chart
 
-Description automatically generated](SRS.007.jpeg)![](https://www.synopsys.com/blogs/software-security/wp-content/uploads/2017/03/rapidapplicationdevelopment-small.jpg)
+![SRS 007](https://user-images.githubusercontent.com/49036494/103459645-e9ff1500-4d21-11eb-8f1f-23dc6bbb201b.jpeg)
+
 
 
 2.3 User Characteristic
@@ -279,7 +280,7 @@ Use Case:
 
 Diagram:
 
-![](SRS.008.png)
+![SRS 008](https://user-images.githubusercontent.com/49036494/103459646-e9ff1500-4d21-11eb-8ab7-a94d9c9b056d.png)
 
 FIGURE I -Profile Management User Case
 
@@ -321,7 +322,7 @@ Using Case:
 
 Diagram:
 
-![](SRS.009.png)
+![SRS 009](https://user-images.githubusercontent.com/49036494/103459648-e9ff1500-4d21-11eb-84b7-14e3245e19eb.png)
 
 FIGURE II – User Use Case
 
@@ -369,7 +370,7 @@ Use Case:
 
 Diagram:
 
-![](SRS.010.png)
+![SRS 010](https://user-images.githubusercontent.com/49036494/103459637-e5d2f780-4d21-11eb-95a6-435a2d18277b.png)
 
 FIGURE III – Admin Use Case
 
