@@ -76,9 +76,7 @@ The remaining chapters and their contents are listed below. The remaining segmen
 
 ## 2.1 Application Design Approach
 ### 2.1.1 Class Diagram
-## ![Diagram
-
-Description automatically generated](sdd%20(2).001.png)
+## ![sdd (2) 001](https://user-images.githubusercontent.com/49036494/103459571-8c6ac880-4d21-11eb-94f5-4ebbc2b2fcfb.png)
 ### 2.2.2 View and Edit the profile
 
 Users will be able to set their profile pictures, names, dishes they like, from their profiles. Users will be able to set their profile pictures, names of dishes they like from their profiles. They will be able to add a secondary email address. So they can recover their accounts even if they forget the email they signed up for.
@@ -122,9 +120,8 @@ The admin user has the authority to add and delete users and add and delete rest
 
 
 
-![Diagram
+![sdd (2) 002](https://user-images.githubusercontent.com/49036494/103459572-8d035f00-4d21-11eb-84e6-ea4bac6211fe.png)
 
-Description automatically generated](sdd%20(2).002.png)**3. USE CASE**
 
 *Express – Flow Chart Diagram*
 
