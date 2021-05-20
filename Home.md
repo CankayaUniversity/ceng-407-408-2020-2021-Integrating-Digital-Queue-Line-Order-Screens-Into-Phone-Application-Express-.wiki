@@ -8,7 +8,7 @@ Welcome to the ceng-407-408-2020-2021-Integrating-Digital-Queue-Line-Order-Scree
 * Muhammed Talha ZAMBAK https://github.com/zambak06
 
 # Project Web Page
-> http://scoin.site
+> https://cannozall.wixsite.com/express
 
 # Description
 
