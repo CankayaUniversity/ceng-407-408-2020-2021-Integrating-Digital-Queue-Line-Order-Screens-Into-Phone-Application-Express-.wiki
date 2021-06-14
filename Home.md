@@ -68,6 +68,8 @@ https://youtu.be/Lp89PWWeySg
 > For further information and to download a code, visit: https://github.com/COD3M4ST3R/Express_Demo_Updated
 
 # GOOGLE PLAY
+![Screenshot 2021-06-14 122514](https://user-images.githubusercontent.com/49036494/121871186-81728600-cd0c-11eb-9217-f3bc30ecf08b.png)
+
 > You can download our finished application from Google Play: https://play.google.com/store/apps/details?id=com.exampleexpress.fooder
 
 # Policy
