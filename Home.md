@@ -56,6 +56,13 @@ https://user-images.githubusercontent.com/49036494/103459846-d86a3d00-4d22-11eb-
   * It will make your business faster since there are dramatical reducing on time to giving an order, taking a line in queue etc.
   * It will reduce using money on spending things like menus, tickets etc.
 
+# Video
+https://youtu.be/Lp89PWWeySg
+
+# Poster
+![Poster](https://user-images.githubusercontent.com/49036494/121868725-fd1f0380-cd09-11eb-9041-2e4380b993a5.png)
+
+
 # Demo
 
 > For further information and to download a code, visit: https://github.com/COD3M4ST3R/Express_Demo_Updated
